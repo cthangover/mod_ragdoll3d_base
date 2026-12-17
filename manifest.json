@@ -1,0 +1,9 @@
+{
+  "id": "ragdoll3d_base",
+  "name": "3D Ragdolls",
+  "version": "0.1.0",
+  "author": "ct",
+  "description": "Jointed skeleton physics, saved poses and static mesh baking for 3D characters.",
+  "categories": ["engine", "library"],
+  "sources": ["src/*.cs"]
+}
